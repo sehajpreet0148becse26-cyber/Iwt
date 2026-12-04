@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors, Specificity &amp; Inheritance</title>
+  <style>
+    /* Element selector (low specificity: 0,0,1) */
+    p { color: #334155; }
+
+    /* Inheritance example: child inherits color & font-family from parent */
+    .profile-container {
+      font-family: Verdana, sans-serif;
+      color: #0f172a;
+      background: #f1f5f9;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    /* Class selector (medium specificity: 0,1,0) */
+    .highlight { color: #0369a1; font-weight: bold; }
+
+    /* Combined / descendant + class selector (0,1,1) */
+    .profile-container .badge { background: #dbeafe; color: #1e40af; padding: 4px 8px; border-radius: 4px; }
+
+    /* Attribute selector (0,1,0) */
+    a[href^="mailto:"] { color: #b45309; text-decoration: underline; }
+
+    /* ID selector (high specificity: 1,0,0) overrides class & element */
+    #student-roll { color: #15803d; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="profile-container">
+    <h1>Student Profile — Selectors Demo</h1>
+    <p class="highlight">Name: Sehajpreet</p>
+    <p id="student-roll" class="highlight">Roll Number: 2610990148 (ID beats class &amp; tag)</p>
+    <p><span class="badge">Chitkara University</span> <span class="badge">CSE Core Sem 1</span></p>
+    <p>Contact: <a href="mailto:sehajpreet0148.becse26@chitkara.edu.in">sehajpreet0148.becse26@chitkara.edu.in</a></p>
+  </div>
+</body>
+</html>

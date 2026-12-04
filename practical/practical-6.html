@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validated Student Registration — Chitkara University</title>
+</head>
+<body>
+  <h1>Student Registration (With HTML5 Validation)</h1>
+  <form action="#" method="post">
+    <p>
+      <label for="v-name">Full Name (2–50 letters/spaces):</label><br>
+      <input
+        type="text"
+        id="v-name"
+        name="v-name"
+        value="Sehajpreet"
+        required
+        minlength="2"
+        maxlength="50"
+        pattern="[A-Za-z ]{2,50}"
+        title="Enter 2 to 50 alphabetic characters and spaces"
+      >
+    </p>
+
+    <p>
+      <label for="v-roll">Roll Number (10 digits):</label><br>
+      <input
+        type="text"
+        id="v-roll"
+        name="v-roll"
+        value="2610990148"
+        required
+        minlength="10"
+        maxlength="10"
+        pattern="[0-9]{10}"
+        title="Roll number must be exactly 10 digits"
+      >
+    </p>
+
+    <p>
+      <label for="v-email">Chitkara Email:</label><br>
+      <input
+        type="email"
+        id="v-email"
+        name="v-email"
+        value="sehajpreet0148.becse26@chitkara.edu.in"
+        required
+        maxlength="100"
+      >
+    </p>
+
+    <p>
+      <label for="v-pass">Password (min 8 characters):</label><br>
+      <input
+        type="password"
+        id="v-pass"
+        name="v-pass"
+        required
+        minlength="8"
+        maxlength="32"
+        placeholder="At least 8 characters"
+      >
+    </p>
+
+    <p>
+      <label for="v-age">Age (16 to 30):</label><br>
+      <input
+        type="number"
+        id="v-age"
+        name="v-age"
+        value="18"
+        min="16"
+        max="30"
+        required
+      >
+    </p>
+
+    <p>
+      <label for="v-sem">Semester (1 to 8):</label><br>
+      <input
+        type="number"
+        id="v-sem"
+        name="v-sem"
+        value="1"
+        min="1"
+        max="8"
+        required
+      >
+    </p>
+
+    <button type="submit">Submit Validated Form</button>
+  </form>
+</body>
+</html>

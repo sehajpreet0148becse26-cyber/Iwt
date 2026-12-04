@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal — UI/UX Layout</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1f2937; }
+    header { background: #1e3a8a; color: #ffffff; padding: 16px 24px; }
+    nav a { color: #e0e7ff; margin-right: 18px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .card { background: #ffffff; padding: 20px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+    .btn { background: #1e3a8a; color: #ffffff; border: none; padding: 10px 16px; border-radius: 5px; cursor: pointer; }
+    .btn:hover { background: #172554; }
+    .feedback { margin-top: 12px; padding: 10px; background: #ecfdf5; border-left: 4px solid #059669; color: #065f46; display: none; }
+    input, textarea { width: 100%; max-width: 420px; padding: 8px; margin-top: 6px; margin-bottom: 12px; border: 1px solid #cbd5e1; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chitkara Student Portal</h1>
+    <nav aria-label="Portal Navigation">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#support">Help &amp; Query</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="dashboard" class="card">
+      <h2>Student Overview</h2>
+      <p><strong>Name:</strong> Sehajpreet</p>
+      <p><strong>Roll Number:</strong> 2610990148</p>
+      <p><strong>Program:</strong> B.E. CSE Core — Semester 1</p>
+      <p><strong>Email:</strong> sehajpreet0148.becse26@chitkara.edu.in</p>
+    </section>
+
+    <section id="support" class="card">
+      <h2>Quick Academic Query</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('msg').style.display='block';">
+        <label for="topic">Subject / Query</label><br>
+        <input type="text" id="topic" value="Lab 17-18 UI/UX Submission" required><br>
+
+        <label for="details">Message</label><br>
+        <textarea id="details" rows="3" required>Submitted by Sehajpreet (2610990148).</textarea><br>
+
+        <button type="submit" class="btn">Send Query</button>
+      </form>
+      <div id="msg" class="feedback" role="status">
+        Your query has been recorded cleanly for Sehajpreet (2610990148).
+      </div>
+    </section>
+  </main>
+</body>
+</html>

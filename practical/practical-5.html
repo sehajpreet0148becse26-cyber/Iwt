@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Portal — Chitkara University</title>
+</head>
+<body>
+  <h1>Online Student Registration Portal</h1>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Personal &amp; Academic Details</legend>
+
+      <p>
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" value="Sehajpreet">
+      </p>
+
+      <p>
+        <label for="rollno">Roll Number:</label><br>
+        <input type="text" id="rollno" name="rollno" value="2610990148">
+      </p>
+
+      <p>
+        <label for="email">University Email:</label><br>
+        <input type="email" id="email" name="email" value="sehajpreet0148.becse26@chitkara.edu.in">
+      </p>
+
+      <p>
+        <label for="password">Portal Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Enter password">
+      </p>
+
+      <p>
+        <span>Gender:</span><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+        <input type="radio" id="prefer-not-to-say" name="gender" value="Prefer not to say" checked>
+        <label for="prefer-not-to-say">Prefer not to say</label>
+      </p>
+
+      <p>
+        <span>Interests:</span><br>
+        <input type="checkbox" id="webdev" name="interests" value="Web Development" checked>
+        <label for="webdev">Web Development</label>
+        <input type="checkbox" id="dsa" name="interests" value="DSA">
+        <label for="dsa">Data Structures</label>
+        <input type="checkbox" id="cloud" name="interests" value="Cloud">
+        <label for="cloud">Cloud &amp; DevOps</label>
+      </p>
+
+      <p>
+        <label for="branch">Branch &amp; Semester:</label><br>
+        <select id="branch" name="branch">
+          <option value="CSE-Core-Sem1" selected>B.E. CSE Core — Semester 1</option>
+          <option value="CSE-AI-Sem1">B.E. CSE AI — Semester 1</option>
+          <option value="IT-Sem1">B.E. IT — Semester 1</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="remarks">Additional Notes:</label><br>
+        <textarea id="remarks" name="remarks" rows="4" cols="45">Enrolled in 26CSE0106 at Chitkara University.</textarea>
+      </p>
+    </fieldset>
+
+    <p>
+      <button type="submit">Register Student</button>
+      <button type="reset">Reset Form</button>
+    </p>
+  </form>
+</body>
+</html>

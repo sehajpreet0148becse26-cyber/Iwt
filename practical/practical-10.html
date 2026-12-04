@@ -24,3 +24,45 @@ body {
   font-size: 1.1em;
   letter-spacing: 0.4px;
 }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inline, Internal &amp; External CSS — 26CSE0106</title>
+  <link rel="stylesheet" href="lab21_22_style.css">
+  <style>
+    /* Internal CSS */
+    .internal-heading {
+      color: #1d4ed8;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .internal-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      padding: 16px;
+      margin: 16px 0;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="internal-heading">CSS Types, Units &amp; Typography</h1>
+
+  <!-- Inline CSS example -->
+  <p style="color: #991b1b; background-color: #fef2f2; padding: 10px; border-radius: 4px; font-weight: bold;">
+    Inline CSS Banner — Student: Sehajpreet | Roll No.: 2610990148
+  </p>
+
+  <section class="internal-card">
+    <h2>Internal CSS Section</h2>
+    <p class="unit-rem">Email: sehajpreet0148.becse26@chitkara.edu.in (styled using rem units)</p>
+  </section>
+
+  <section class="external-box">
+    <h2>External CSS Section</h2>
+    <p class="unit-em">Chitkara University — B.E. CSE Core, Semester 1 (styled using em units)</p>
+  </section>
+</body>
+</html>
